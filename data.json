@@ -368,6 +368,17 @@
       "imgs": [
         "images/1795054769739-mqf7j.jpg"
       ]
+    },
+    {
+      "id": 1798683520721,
+      "name": "Quỹ Ngày Hội Yêu Thương",
+      "amount": 518000,
+      "date": "2026-12-31",
+      "note": "",
+      "type": "chi",
+      "imgs": [
+        "images/1798683517598-gl579.jpg"
+      ]
     }
   ]
 }

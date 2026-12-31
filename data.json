@@ -372,12 +372,13 @@
     {
       "id": 1798683520721,
       "name": "Quỹ Ngày Hội Yêu Thương",
-      "amount": 518000,
+      "amount": 650000,
       "date": "2026-12-31",
       "note": "",
       "type": "chi",
       "imgs": [
-        "images/1798683517598-gl579.jpg"
+        "images/1798683517598-gl579.jpg",
+        "images/1798705257469.jpg"
       ]
     }
   ]
